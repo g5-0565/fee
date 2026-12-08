@@ -1,0 +1,65 @@
+
+Q1 Files used in notes app:
+
+App.jsx,
+Home.jsx,
+index.css,
+main.jsx,
+Notes.jsx,
+Protected.jsx,
+script.txt,
+session.jsx,
+SignIn.jsx,
+SignUp.jsx,
+supabaseclient.js,
+useAuthstore.js,
+useNotesStore.js,
+images/image1.jpg
+
+Q2. Need of these files
+
+- App.jsx: Main application component.
+- Home.jsx: Displays the home page.
+- index.css: Provides styling.
+- main.jsx: Entry point of React app.
+- Notes.jsx: Manages notes.
+- Protected.jsx: Protects pages from unauthorized users.
+- script.txt: Contains supporting scripts.
+- session.jsx: Manages user sessions.
+- SignIn.jsx: User login.
+- SignUp.jsx: User registration.
+- supabaseClient.js: Connects app with Supabase.
+- useAuthStore.js: Manages authentication using Zustand.
+- useNotesStore.js: Manages notes using Zustand.
+- image1.jpg: Image used in the app.
+
+
+Q3. Description of content inside each file
+
+- App.jsx: Routing and component management.
+- Home.jsx: Home page design.
+- index.css: CSS styling.
+- main.jsx: Renders the App component.
+- Notes.jsx: Add, edit and delete notes.
+- Protected.jsx: Checks user authentication.
+- script.txt: Supporting script information.
+- session.jsx: Handles user sessions.
+- SignIn.jsx: Login form.
+- SignUp.jsx: Registration form.
+- supabaseClient.js: Supabase connection setup.
+- useAuthStore.js: Authentication functions.
+- useNotesStore.js: Notes CRUD operations.
+- image1.jpg: Application image.
+
+
+Q4. Flow of the system
+
+1. Application starts from main.jsx.
+2. App.jsx manages routing.
+3. User opens Home page.
+4. User signs up or signs in.
+5. Supabase verifies authentication.
+6. Protected.jsx checks login status.
+7. User accesses Notes page.
+8. User adds, views, edits or deletes notes.
+9. Zustand manages state and Supabase stores data.
